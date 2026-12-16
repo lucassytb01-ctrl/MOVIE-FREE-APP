@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050505">
+  <title>VINOXMOVIE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <a class="logo" href="#">
+    <span>VINOX</span>MOVIE
+  </a>
+
+  <nav>
+    <button class="nav-button active" data-tab="home">ACCUEIL</button>
+    <button class="nav-button" data-tab="films">FILM</button>
+    <button class="nav-button" data-tab="series">SERIES</button>
+  </nav>
+</header>
+
+<main>
+
+  <section id="home" class="page active">
+    <div class="hero">
+      <div>
+        <p class="red">À L'AFFICHE</p>
+        <h1>Jumanji</h1>
+        <p class="meta">1995 • Aventure • Fantastique</p>
+
+        <p class="description">
+          En 1969, Alan découvre un mystérieux jeu de société appelé Jumanji.
+          En lançant les dés, il est aspiré dans le jeu.
+          Des années plus tard, deux enfants retrouvent le jeu et libèrent Alan.
+          Mais chaque partie déclenche des dangers incroyables dans le monde réel.
+          Ils doivent terminer le jeu pour tout remettre en ordre !
+        </p>
+
+        <button class="primary" data-film="jumanji">
+          DÉCOUVRIR LE FILM
+        </button>
+      </div>
+
+      <div class="hero-poster">
+        <span>JUMANJI</span>
+      </div>
+    </div>
+
+    <h2>À découvrir</h2>
+    <div id="home-catalogue" class="catalogue"></div>
+  </section>
+
+  <section id="films" class="page">
+    <h1>Films</h1>
+    <div id="film-catalogue" class="catalogue"></div>
+  </section>
+
+  <section id="series" class="page">
+    <h1>Séries</h1>
+    <p class="empty">Aucune série pour le moment.</p>
+  </section>
+
+  <section id="details" class="page">
+    <button class="back" data-back>← RETOUR</button>
+
+    <div class="detail">
+      <div id="detail-poster" class="detail-poster"></div>
+
+      <div>
+        <p class="red">FICHE DU FILM</p>
+        <h1 id="detail-title"></h1>
+        <p id="detail-meta" class="meta"></p>
+        <p id="detail-description" class="description"></p>
+
+        <button id="watch-button" class="primary">
+          ▶ VISIONNER
+        </button>
+
+        <p id="detail-message" class="message"></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="watch" class="page">
+    <button class="back" data-back>← RETOUR AU FILM</button>
+
+    <h1 id="player-title"></h1>
+
+    <div class="video-container">
+      <video id="video-player" controls playsinline preload="metadata"></video>
+      <div id="video-placeholder" class="placeholder">
+        <span>▶</span>
+        <p>Lecteur VINOXMOVIE</p>
+      </div>
+    </div>
+
+    <p id="player-message" class="message"></p>
+  </section>
+
+</main>
+
+<footer>VINOXMOVIE</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
